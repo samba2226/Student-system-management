@@ -43,4 +43,4 @@ This frontend module is designed to integrate into a connected ecosystem where s
 ## Installation
 1. Clone the repository:  
    ```bash
-   git clone <your-github-link>
+   git clone https://github.com/samba2226/resume-system-trail-task.git
