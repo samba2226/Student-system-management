@@ -1,7 +1,7 @@
 # Resume Builder – Next-Generation Resume System
 
 ## Project Overview
-This project is a frontend module for a next-generation **Resume Building & Career Ecosystem**. Users can dynamically input:
+This project is a frontend module of a next-generation **Resume Building & Career Ecosystem**. Users can dynamically input their:
 
 - Personal Details
 - Education
@@ -13,34 +13,37 @@ This project is a frontend module for a next-generation **Resume Building & Care
 - Academic Achievements
 - Optional Information
 
-The system generates a **live resume preview** with a **PDF download option**, making it easy to create professional resumes quickly.
+The system generates a **live resume preview** and includes a **PDF download feature**, allowing students and professionals to create professional resumes quickly. The UI is built with **Bootstrap 5** for a responsive, modern, and user-friendly design.
 
 ---
 
-## Features
-- **Dynamic Resume Preview**: Updates instantly as users add information.
-- **Multiple Entries**: Supports multiple education, project, internship, and work experience entries.
-- **Key Skills & Languages**: Users can add and manage multiple skills and languages.
-- **Academic Achievements & Optional Info**: Additional sections for personalization.
-- **PDF Export**: Download resume as a professional PDF using jsPDF.
-- **Modular React Components**: Clean, reusable code structure.
+## Approach
+- Built using **React.js** with a **component-based architecture** for modularity.  
+- Each section manages its **own state** using `useState`, supporting multiple entries dynamically.  
+- **ResumePreview** component consolidates all data and updates in real-time.  
+- **jsPDF** is used to generate downloadable professional PDFs.  
+- **Bootstrap 5** ensures the app is **responsive** across desktop and mobile devices.
 
 ---
 
 ## Tools Used
-- **React.js** – Frontend framework for dynamic UI.
-- **jsPDF** – Generate downloadable PDF resumes.
-- **HTML/CSS** – Styling and layout.
-- Bootstrap.
+- **React.js** – Frontend framework for dynamic UI  
+- **Bootstrap 5** – Responsive and modern UI styling  
+- **jsPDF** – PDF generation  
+- **HTML/CSS** – Base styling and layout  
 
 ---
 
-## How It Contributes
-This frontend module is designed to integrate into a connected ecosystem where student achievements across **internships, hackathons, and online courses** automatically update their professional resume in real-time. It is **ready for backend integration** to fetch and push user data from multiple platforms.
+## Contribution to the System
+- Provides a **ready-to-integrate frontend module** for the Resume Ecosystem.  
+- Supports **automatic resume updates** if connected to backend APIs or external platforms (internships, hackathons, courses).  
+- Modular design allows future **extension for AI-based resume summaries or skill verification modules**.  
+- Manages **multiple entries** in all sections to create a detailed and professional resume.  
 
 ---
 
 ## Installation
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/samba2226/resume-system-trail-task.git
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/resume-system-trial-task.git
