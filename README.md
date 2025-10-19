@@ -1,70 +1,46 @@
-# Getting Started with Create React App
+# Resume Builder – Next-Generation Resume System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Project Overview
+This project is a frontend module for a next-generation **Resume Building & Career Ecosystem**. Users can dynamically input:
 
-## Available Scripts
+- Personal Details
+- Education
+- Projects
+- Internships
+- Work Experience
+- Key Skills
+- Languages
+- Academic Achievements
+- Optional Information
 
-In the project directory, you can run:
+The system generates a **live resume preview** with a **PDF download option**, making it easy to create professional resumes quickly.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Features
+- **Dynamic Resume Preview**: Updates instantly as users add information.
+- **Multiple Entries**: Supports multiple education, project, internship, and work experience entries.
+- **Key Skills & Languages**: Users can add and manage multiple skills and languages.
+- **Academic Achievements & Optional Info**: Additional sections for personalization.
+- **PDF Export**: Download resume as a professional PDF using jsPDF.
+- **Modular React Components**: Clean, reusable code structure.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Tools Used
+- **React.js** – Frontend framework for dynamic UI.
+- **jsPDF** – Generate downloadable PDF resumes.
+- **HTML/CSS** – Styling and layout.
+- Bootstrap.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## How It Contributes
+This frontend module is designed to integrate into a connected ecosystem where student achievements across **internships, hackathons, and online courses** automatically update their professional resume in real-time. It is **ready for backend integration** to fetch and push user data from multiple platforms.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Installation
+1. Clone the repository:  
+   ```bash
+   git clone <your-github-link>
